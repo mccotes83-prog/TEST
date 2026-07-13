@@ -36,7 +36,7 @@ dependencies = [
     "sqlalchemy==2.0.38",
     "sqlmodel==0.0.23",
     "typing-extensions==4.12.2",
-    "uvicorn==0.32.1",
+    "uvicorn==0.51.0",
     "websockets==15.0.1",
     "zstandard==0.23.0",
     "palworld-save-tools @ git+https://github.com/oMaN-Rod/palworld-save-tools.git@main",
